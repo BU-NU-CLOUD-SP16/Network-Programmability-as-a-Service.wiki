@@ -2,11 +2,9 @@
 
 ## Network virtualization and programmability
 
-Project logistics
 
-Mentor: Somaya Arianfar email: nessa.arian-at-gmail dot com
 
-Project Overview
+### Project Overview
 
 Massachusetts Open Cloud (MOC) envisions an open cloud exchange model in which customers can rent out hardware resources and cloud services from a number of different hardware and cloud providers. Networking plays an important role in realizing this model. Several networking challenges arise when multiple providers are involved in serving a customer. Some of these challenges include: supporting interoperability for services that span different HW providers and cloud providers, and allowing customers to have the same kinds of control that they have over the network when they own the HW.
 
@@ -19,3 +17,5 @@ Evaluate various aspects of the resulting system, and
 Explore novel networking services enabled by providing full network control to the customers
 
 
+
+Mentor: Somaya Arianfar email: nessa.arian-at-gmail dot com
